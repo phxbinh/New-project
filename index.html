@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Mini Framework + Supabase</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+    a { margin: 10px; color: blue; }
+    .active { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Load Supabase từ CDN -->
+  <script type="module">
+    import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+    window.supabase = createClient('YOUR_SUPABASE_URL', 'YOUR_SUPABASE_ANON_KEY');
+  </script>
+
+  <!-- Load app.js -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
